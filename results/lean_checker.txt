@@ -1,0 +1,15 @@
+Toolchain: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Platform: x86_64-unknown-linux-gnu
+Build command: lake build
+Build started: 2026-12-19T19:37:30Z
+Build ended: 2026-12-19T19:38:04Z
+Build rc: 0
+Build peak_mem_mb: 3328
+Axioms command: lake env lean AxiomsCheck.lean
+Axioms rc: 0 (25/25 theorems verified, 0 sorryAx, 0 native_decide, standard axioms only; see results/lean_axioms_check.txt)
+Checker command: ulimit -s unlimited && lake env leanchecker Polya4DNeumann
+Checker started: 2026-12-19T19:38:04Z
+Checker ended: 2026-12-19T19:38:22Z
+Checker rc: 0
+Checker peak_mem_mb: 3877
+Status: PASS

@@ -1,0 +1,142 @@
+{
+  "sources": {
+    "cert4d_ball.c": "ef20840849b633a582b8e97ef7fca43e9286eeac63bdea69ae6f9a457a0538f6",
+    "cert4d_fem_upper_bridge.c": "736a39d4f340e8aa829bff057e29db8dd9e52d865cf601f2e66b4b8158cf102d",
+    "cert4d_lowk_fem_floor.c": "54ecc63d4307525d6ac9e74bc2173261e26078271bddf73c012420f3393efb3f",
+    "cert4d_oblate_carlson_bridge.c": "a3a7ea5cc818bf462eaa72c19df584b2980ca6d8843c32e38132692395391214",
+    "cert4d_oblate_nearball_fem.c": "bb4f64793fa1c1cab67280e2a9f5aed177c98edc711fcff80359a7bf6253f2d6",
+    "cert4d_oblate_refined_tail.c": "ecc0e0cb7aaec6d64486570b83ad6a9179b676528d52bb762f09d44518e9ce6d",
+    "cert4d_oblate_thin_nearball_tail.c": "c08d3fcf2005990877fe2d5c8d7d4bb4cfeed131264492974b9e7ebf90b2a56c",
+    "cert4d_prolate_carlson_bridge.c": "0c696ca82c4657c7d74265b969a50236455063fece4a8c556df337f5e37ebfbe",
+    "cert4d_prolate_nearball_tail.c": "5da376233b86fea04a0649381c2e902be29da45186e03781cd18f894f32be30b",
+    "cert4d_prolate_thin_tail.c": "40d2b058dce69e5f38c8481624bf7bc86021f52122a01a663a9db37772d50928",
+    "ritz4d.py": "2ae85a6a46d9216d6baa1b355822e9b235f596f1d7ff7e023d4477c74bec4a7a",
+    "verify_ritz_crosscheck.py": "f65bc5e5cfa6b61fc3f1d491c9880f7aad4b6d07922f9a2684f05cc2238ed6c9"
+  },
+  "outputs": {
+    "ball_O0.out": "6247c0c9db69bbe1b9c9434c0d97c9e722161d024ca72e00ebc08f995744f391",
+    "ball_O2.out": "6247c0c9db69bbe1b9c9434c0d97c9e722161d024ca72e00ebc08f995744f391",
+    "fem_upper_bridge_O0.out": "591b07be602b59468e1e16806f0a0316ddcee2fb041eb4b785ca91af69df469b",
+    "fem_upper_bridge_O2.out": "591b07be602b59468e1e16806f0a0316ddcee2fb041eb4b785ca91af69df469b",
+    "lowk_fem_floor_O0.out": "ff7f537267bcf9f5a925ea21304c3ffe48713688e78be438b1e738b0b4c625a4",
+    "lowk_fem_floor_O2.out": "ff7f537267bcf9f5a925ea21304c3ffe48713688e78be438b1e738b0b4c625a4",
+    "oblate_carlson_bridge_part1_O0.out": "71e2eb6ebbd8480357244e13c2365edab58023c5ccebf9b270b54807aa76bba0",
+    "oblate_carlson_bridge_part1_O2.out": "71e2eb6ebbd8480357244e13c2365edab58023c5ccebf9b270b54807aa76bba0",
+    "oblate_carlson_bridge_part2a_O0.out": "b2151f196d846f005bebfde848a1df974d7daad88b3d9b203048d697abb357c7",
+    "oblate_carlson_bridge_part2a_O2.out": "b2151f196d846f005bebfde848a1df974d7daad88b3d9b203048d697abb357c7",
+    "oblate_carlson_bridge_part2b_O0.out": "73fc91b45c389615b16352e40a954a22d480c21aa8fb7005d6e3d667eb9dd7d2",
+    "oblate_carlson_bridge_part2b_O2.out": "73fc91b45c389615b16352e40a954a22d480c21aa8fb7005d6e3d667eb9dd7d2",
+    "oblate_carlson_bridge_part3a_O0.out": "d21c06916956df8cd8af1330893a7c6a42954f5589219a4bd25efad3123d7015",
+    "oblate_carlson_bridge_part3a_O2.out": "d21c06916956df8cd8af1330893a7c6a42954f5589219a4bd25efad3123d7015",
+    "oblate_carlson_bridge_part3b_O0.out": "31f4753013c149e003ccd12b7562e9c9c4cc014e75937dbf1f98c21a01f2e2c5",
+    "oblate_carlson_bridge_part3b_O2.out": "31f4753013c149e003ccd12b7562e9c9c4cc014e75937dbf1f98c21a01f2e2c5",
+    "oblate_carlson_bridge_part4_O0.out": "3b165b02cf210e8ed67cc1fdfbdb951270084eb4e61a7925b1c2f3ae5546ae1b",
+    "oblate_carlson_bridge_part4_O2.out": "3b165b02cf210e8ed67cc1fdfbdb951270084eb4e61a7925b1c2f3ae5546ae1b",
+    "oblate_nearball_fem_O0.out": "f7b3c7d1912d5040e2431aca6d734c4a3cecf9c32e385508fdd3b3daf672f402",
+    "oblate_nearball_fem_O2.out": "f7b3c7d1912d5040e2431aca6d734c4a3cecf9c32e385508fdd3b3daf672f402",
+    "oblate_refined_tail_O0.out": "59d9790c401f409347b583f5fbe3d94c30387422c65a4849f0d5671eeafb5756",
+    "oblate_refined_tail_O2.out": "59d9790c401f409347b583f5fbe3d94c30387422c65a4849f0d5671eeafb5756",
+    "oblate_thin_nearball_tail_O0.out": "6109cf524031fc93919a6ad7e7d2ddee8a8da8bd313f09230f2a9b044a45ecc5",
+    "oblate_thin_nearball_tail_O2.out": "6109cf524031fc93919a6ad7e7d2ddee8a8da8bd313f09230f2a9b044a45ecc5",
+    "prolate_carlson_bridge_O0.out": "6b329baffc5d6ce5348dfda1f813db3dd596920490a24e31d01d8925cdbfa3bc",
+    "prolate_carlson_bridge_O2.out": "6b329baffc5d6ce5348dfda1f813db3dd596920490a24e31d01d8925cdbfa3bc",
+    "prolate_nearball_tail_O0.out": "250ad1296534d3a2637b9aa6b05859a9a896407f68893e2320bea3c484120cfa",
+    "prolate_nearball_tail_O2.out": "250ad1296534d3a2637b9aa6b05859a9a896407f68893e2320bea3c484120cfa",
+    "prolate_thin_tail_O0.out": "b08be7939cfd0786ce6c32cf760dad1ad6b3f757a7433e27924d8209e44ef729",
+    "prolate_thin_tail_O2.out": "b08be7939cfd0786ce6c32cf760dad1ad6b3f757a7433e27924d8209e44ef729",
+    "prufer_verify.log": "c46e78000bed9037436aa43ea7830d8b1e6c049ac0aa0263dcf7fb03cd16b32e",
+    "ritz_crosscheck.log": "f143d0a8ba3e545eafc6adce5f51c8d12fd5f811abedcb54bc9231991966c868"
+  },
+  "pairs": [
+    {
+      "stem": "ball",
+      "o0": "ball_O0.out",
+      "o2": "ball_O2.out",
+      "sha256": "6247c0c9db69bbe1b9c9434c0d97c9e722161d024ca72e00ebc08f995744f391"
+    },
+    {
+      "stem": "prolate_nearball_tail",
+      "o0": "prolate_nearball_tail_O0.out",
+      "o2": "prolate_nearball_tail_O2.out",
+      "sha256": "250ad1296534d3a2637b9aa6b05859a9a896407f68893e2320bea3c484120cfa"
+    },
+    {
+      "stem": "fem_upper_bridge",
+      "o0": "fem_upper_bridge_O0.out",
+      "o2": "fem_upper_bridge_O2.out",
+      "sha256": "591b07be602b59468e1e16806f0a0316ddcee2fb041eb4b785ca91af69df469b"
+    },
+    {
+      "stem": "oblate_thin_nearball_tail",
+      "o0": "oblate_thin_nearball_tail_O0.out",
+      "o2": "oblate_thin_nearball_tail_O2.out",
+      "sha256": "6109cf524031fc93919a6ad7e7d2ddee8a8da8bd313f09230f2a9b044a45ecc5"
+    },
+    {
+      "stem": "oblate_nearball_fem",
+      "o0": "oblate_nearball_fem_O0.out",
+      "o2": "oblate_nearball_fem_O2.out",
+      "sha256": "f7b3c7d1912d5040e2431aca6d734c4a3cecf9c32e385508fdd3b3daf672f402"
+    },
+    {
+      "stem": "prolate_thin_tail",
+      "o0": "prolate_thin_tail_O0.out",
+      "o2": "prolate_thin_tail_O2.out",
+      "sha256": "b08be7939cfd0786ce6c32cf760dad1ad6b3f757a7433e27924d8209e44ef729"
+    },
+    {
+      "stem": "oblate_refined_tail",
+      "o0": "oblate_refined_tail_O0.out",
+      "o2": "oblate_refined_tail_O2.out",
+      "sha256": "59d9790c401f409347b583f5fbe3d94c30387422c65a4849f0d5671eeafb5756"
+    },
+    {
+      "stem": "lowk_fem_floor",
+      "o0": "lowk_fem_floor_O0.out",
+      "o2": "lowk_fem_floor_O2.out",
+      "sha256": "ff7f537267bcf9f5a925ea21304c3ffe48713688e78be438b1e738b0b4c625a4"
+    },
+    {
+      "stem": "prolate_carlson_bridge",
+      "o0": "prolate_carlson_bridge_O0.out",
+      "o2": "prolate_carlson_bridge_O2.out",
+      "sha256": "6b329baffc5d6ce5348dfda1f813db3dd596920490a24e31d01d8925cdbfa3bc"
+    },
+    {
+      "stem": "oblate_carlson_bridge_part1",
+      "o0": "oblate_carlson_bridge_part1_O0.out",
+      "o2": "oblate_carlson_bridge_part1_O2.out",
+      "sha256": "71e2eb6ebbd8480357244e13c2365edab58023c5ccebf9b270b54807aa76bba0"
+    },
+    {
+      "stem": "oblate_carlson_bridge_part2a",
+      "o0": "oblate_carlson_bridge_part2a_O0.out",
+      "o2": "oblate_carlson_bridge_part2a_O2.out",
+      "sha256": "b2151f196d846f005bebfde848a1df974d7daad88b3d9b203048d697abb357c7"
+    },
+    {
+      "stem": "oblate_carlson_bridge_part2b",
+      "o0": "oblate_carlson_bridge_part2b_O0.out",
+      "o2": "oblate_carlson_bridge_part2b_O2.out",
+      "sha256": "73fc91b45c389615b16352e40a954a22d480c21aa8fb7005d6e3d667eb9dd7d2"
+    },
+    {
+      "stem": "oblate_carlson_bridge_part3a",
+      "o0": "oblate_carlson_bridge_part3a_O0.out",
+      "o2": "oblate_carlson_bridge_part3a_O2.out",
+      "sha256": "d21c06916956df8cd8af1330893a7c6a42954f5589219a4bd25efad3123d7015"
+    },
+    {
+      "stem": "oblate_carlson_bridge_part3b",
+      "o0": "oblate_carlson_bridge_part3b_O0.out",
+      "o2": "oblate_carlson_bridge_part3b_O2.out",
+      "sha256": "31f4753013c149e003ccd12b7562e9c9c4cc014e75937dbf1f98c21a01f2e2c5"
+    },
+    {
+      "stem": "oblate_carlson_bridge_part4",
+      "o0": "oblate_carlson_bridge_part4_O0.out",
+      "o2": "oblate_carlson_bridge_part4_O2.out",
+      "sha256": "3b165b02cf210e8ed67cc1fdfbdb951270084eb4e61a7925b1c2f3ae5546ae1b"
+    }
+  ]
+}

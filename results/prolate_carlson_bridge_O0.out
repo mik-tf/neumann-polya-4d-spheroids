@@ -1,0 +1,21 @@
+PROLATE_BRIDGE SELF-CERT OK (PI=[3.141592653590,3.141592653590], NELO=22)
+PRO_BRIDGE [0.015,0.050] k=[ 35.0,120.0] strips=32 nu= 384 steps=  2673 min_dk=0.0092 min_sl=+0.04152 fail=0 chk=523574b07631ae77 CERTIFIED
+PRO_BRIDGE [0.015,0.050] k=[120.0,240.0] strips=80 nu= 768 steps=  6907 min_dk=0.0169 min_sl=+0.05990 fail=0 chk=f7cf3998f6801f8b CERTIFIED
+PRO_BRIDGE [0.050,0.150] k=[ 35.0,110.0] strips=32 nu= 384 steps=  3050 min_dk=0.0372 min_sl=+0.02913 fail=0 chk=84a6dafe59156ef0 CERTIFIED
+PRO_BRIDGE [0.050,0.150] k=[110.0,190.0] strips=56 nu= 640 steps=  5285 min_dk=0.0033 min_sl=+0.03088 fail=0 chk=4c7d5e6c233c43fe CERTIFIED
+PRO_BRIDGE [0.150,0.250] k=[ 35.0,110.0] strips=20 nu= 384 steps=  2065 min_dk=0.0350 min_sl=+0.03184 fail=0 chk=437925377acfd267 CERTIFIED
+PRO_BRIDGE [0.150,0.250] k=[110.0,180.0] strips=28 nu= 640 steps=  2988 min_dk=0.0045 min_sl=+0.02664 fail=0 chk=038fe542dc96984c CERTIFIED
+PRO_BRIDGE [0.250,0.400] k=[ 35.0,120.0] strips=24 nu= 512 steps=  2791 min_dk=0.0068 min_sl=+0.03302 fail=0 chk=8c913d0ef57d17eb CERTIFIED
+PRO_BRIDGE [0.250,0.400] k=[120.0,220.0] strips=40 nu= 768 steps=  6147 min_dk=0.0091 min_sl=+0.02608 fail=0 chk=a85407dd005e98cf CERTIFIED
+PRO_BRIDGE [0.400,0.500] k=[ 35.0,140.0] strips=16 nu= 512 steps=  2326 min_dk=0.0571 min_sl=+0.03289 fail=0 chk=f30261498d93f07f CERTIFIED
+PRO_BRIDGE [0.400,0.500] k=[140.0,300.0] strips=36 nu=1024 steps=  8569 min_dk=0.0212 min_sl=+0.02804 fail=0 chk=10047d285e904c36 CERTIFIED
+PRO_BRIDGE [0.500,0.550] k=[100.0,300.0] strips=20 nu=1024 steps=  5493 min_dk=0.0493 min_sl=+0.03010 fail=0 chk=d71be660da3708a2 CERTIFIED
+PRO_BRIDGE [0.550,0.700] k=[100.0,260.0] strips=40 nu= 768 steps= 10122 min_dk=0.0500 min_sl=+0.02092 fail=0 chk=1d773ebc9fc9f5f1 CERTIFIED
+PRO_BRIDGE [0.550,0.700] k=[260.0,460.0] strips=80 nu=1280 steps= 35015 min_dk=0.0004 min_sl=+0.00664 fail=0 chk=d9b0c1d9b92dbad5 CERTIFIED
+PRO_BRIDGE [0.700,0.850] k=[100.0,250.0] strips=36 nu= 768 steps=  8983 min_dk=0.0099 min_sl=+0.02025 fail=0 chk=5d902153c97e1d88 CERTIFIED
+PRO_BRIDGE [0.700,0.850] k=[250.0,435.0] strips=72 nu=1280 steps= 33515 min_dk=0.0024 min_sl=+0.00517 fail=0 chk=181392d844520771 CERTIFIED
+PRO_BRIDGE [0.850,0.900] k=[100.0,260.0] strips=16 nu= 896 steps=  3912 min_dk=0.0115 min_sl=+0.02532 fail=0 chk=06d60eeab32440d1 CERTIFIED
+PRO_BRIDGE [0.850,0.900] k=[260.0,440.0] strips=32 nu=1536 steps= 13069 min_dk=0.0015 min_sl=+0.01022 fail=0 chk=48b6533338975855 CERTIFIED
+PRO_BRIDGE [0.900,0.940] k=[100.0,260.0] strips=14 nu= 896 steps=  3443 min_dk=0.0009 min_sl=+0.02349 fail=0 chk=7c8ca929db6e346f CERTIFIED
+PRO_BRIDGE [0.900,0.940] k=[260.0,445.0] strips=28 nu=1536 steps= 12657 min_dk=0.0116 min_sl=+0.00678 fail=0 chk=f2466e1fece35b63 CERTIFIED
+SUMMARY stages=19 total_strips=702 total_steps=169010 global_min_dk=0.0004 global_min_sl=+0.00517 failed_strips=0 chk=f94ba80ebe551b62

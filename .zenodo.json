@@ -1,0 +1,44 @@
+{
+  "title": "Neumann Pólya's Conjecture for Four-Dimensional Prolate and Oblate Spheroids",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25105974",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25419222",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25422489",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "description": "A computer-assisted proof that every four-dimensional prolate and oblate spheroid satisfies Pólya's conjecture for Neumann eigenvalues across all aspect ratios gamma in (0, 1] and all frequencies k > 0. Normalized to the volume of the unit four-ball (pi^2 / 2), the Neumann counting function satisfies N_N(E_4; k) >= k^4 / 64 identically. The proof combines a self-contained four-dimensional ball theorem, an exact four-dimensional lifted-Prufer phase identity, opposite-parity double-well pairing, uniform thin-domain all-k closures for needles and pancakes, certified high-frequency tails (peak K_tail <= 475 prolate and <= 1050 oblate), quadratic bubble finite-element low-frequency floors, and Carlson elliptic lifted-Prufer bridges across 702 prolate strips and 1,140 oblate strips. Every numerical certificate is implemented in standalone zero-libm C99 with zero fused multiply-add instructions and byte-identical -O0 and -O2 outputs across all 15 transcripts, cross-checked against 9,752 live Rayleigh-Ritz eigenvalues with zero violations. A standalone zero-Mathlib Lean 4 (v4.36.0) development checks the algebraic lifted-Prufer lemmas, exact rational seam-cover tables, digest-format manifest table, and logical case-split assembly conditional on the analytic and C99 pillar hypotheses, with zero sorry, zero custom axioms, and zero native_decide.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Pólya's conjecture",
+    "Neumann Laplacian",
+    "eigenvalue counting function",
+    "four-dimensional spheroids",
+    "prolate spheroid",
+    "oblate spheroid",
+    "lifted Prüfer phase",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

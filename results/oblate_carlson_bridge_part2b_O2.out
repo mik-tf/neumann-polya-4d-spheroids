@@ -1,0 +1,8 @@
+OBLATE_BRIDGE SELF-CERT OK (PI=[3.141592653590,3.141592653590], NTAB=23, NELO=24)
+OBL_BRIDGE [0.250,0.300] k=[ 45.0, 200.0] strips=12 nu= 512 steps=  3013 min_dk=0.0495 min_sl=+0.02100 fail=0 chk=416e9ee3652a31c5 CERTIFIED
+OBL_BRIDGE [0.250,0.300] k=[200.0, 540.0] strips=26 nu= 768 steps= 15230 min_dk=0.0051 min_sl=+0.01421 fail=0 chk=ce313d9a9ac8b36e CERTIFIED
+OBL_BRIDGE [0.250,0.300] k=[540.0,1050.0] strips=56 nu=1280 steps= 53149 min_dk=0.0044 min_sl=+0.01273 fail=0 chk=a7e34220f456a39f CERTIFIED
+OBL_BRIDGE [0.300,0.350] k=[ 35.0, 200.0] strips= 8 nu= 512 steps=  3118 min_dk=0.0105 min_sl=+0.00571 fail=0 chk=f561f2c98664a4b3 CERTIFIED
+OBL_BRIDGE [0.300,0.350] k=[200.0, 520.0] strips=24 nu= 768 steps= 14172 min_dk=0.0100 min_sl=+0.01438 fail=0 chk=f664344c9189dcce CERTIFIED
+OBL_BRIDGE [0.300,0.350] k=[520.0,1000.0] strips=48 nu=1280 steps= 48080 min_dk=0.0098 min_sl=+0.01146 fail=0 chk=e7e640e451509c2a CERTIFIED
+SUMMARY(PART2B_[0.250,0.350]) stages=6 total_strips=174 total_steps=136762 global_min_dk=0.0044 global_min_sl=+0.00571 failed_strips=0 chk=35aa0d828dc22ed6

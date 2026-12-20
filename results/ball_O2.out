@@ -1,0 +1,6 @@
+CHECK exact Bessel counts: N(k=10)=239 N(k=25)=7375 OK
+LOW  0<lam<=7.5 CERTIFIED: count>=1 > W_hi=0.8789062500
+FINITE 0<k<=60.0 CERTIFIED: steps=47 Lmax=60 N=55 lam_max=0x1.c2p+11 k_max>=60.000000
+TAIL k>=47.0 CERTIFIED: c1=[0.0479655682,0.0479655683] m3_lo=5.399733 > rhs2_hi=5.033327 deriv_lo=6.581854 > C2_hi=0.107092
+OVERLAP [47.0, 60.0] CERTIFIED -> ALL k > 0 PROVED
+fails=0

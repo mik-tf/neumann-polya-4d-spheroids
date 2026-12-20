@@ -1,0 +1,21 @@
+=== 1. Lifted-Prufer Asymptotic Limit Check ===
+Checked 192 (family, q, l, n) cases: max_err_prolate=1.6562e-02 rad, max_err_oblate=1.4722e-02 rad (2*pi=6.2832, pi/4=0.7854)
+
+=== 2. Sector-by-Sector Count Match vs ritz4d.py ===
+  prolate g=0.25 k=10.0: N_prufer=  271 N_ritz=  271 W= 156.25 margin=+0.7344 diffs=0 t=1.6s
+  prolate g=0.50 k=10.0: N_prufer=  256 N_ritz=  256 W= 156.25 margin=+0.6384 diffs=0 t=1.2s
+  prolate g=0.75 k=10.0: N_prufer=  265 N_ritz=  265 W= 156.25 margin=+0.6960 diffs=0 t=1.2s
+  prolate g=0.90 k=10.0: N_prufer=  239 N_ritz=  239 W= 156.25 margin=+0.5296 diffs=0 t=1.2s
+  prolate g=0.99 k=10.0: N_prufer=  239 N_ritz=  239 W= 156.25 margin=+0.5296 diffs=0 t=1.3s
+  oblate  g=0.25 k=10.0: N_prufer=  312 N_ritz=  312 W= 156.25 margin=+0.9968 diffs=0 t=0.9s
+  oblate  g=0.50 k=10.0: N_prufer=  267 N_ritz=  267 W= 156.25 margin=+0.7088 diffs=0 t=0.8s
+  oblate  g=0.75 k=10.0: N_prufer=  261 N_ritz=  261 W= 156.25 margin=+0.6704 diffs=0 t=0.9s
+  oblate  g=0.90 k=10.0: N_prufer=  238 N_ritz=  238 W= 156.25 margin=+0.5232 diffs=0 t=1.0s
+  oblate  g=0.99 k=10.0: N_prufer=  239 N_ritz=  239 W= 156.25 margin=+0.5296 diffs=0 t=1.1s
+  prolate g=0.50 k=15.0: N_prufer= 1129 N_ritz= 1129 W= 791.02 margin=+0.4273 diffs=0 t=3.7s
+  oblate  g=0.50 k=15.0: N_prufer= 1118 N_ritz= 1118 W= 791.02 margin=+0.4134 diffs=0 t=1.9s
+  prolate g=0.25 k=15.0: N_prufer= 1159 N_ritz= 1159 W= 791.02 margin=+0.4652 diffs=0 t=4.2s
+  oblate  g=0.25 k=15.0: N_prufer= 1193 N_ritz= 1193 W= 791.02 margin=+0.5082 diffs=0 t=1.8s
+  prolate g=0.10 k=10.0: N_prufer=  311 N_ritz=  311 W= 156.25 margin=+0.9904 diffs=0 t=2.2s
+  oblate  g=0.10 k=10.0: N_prufer=  446 N_ritz=  446 W= 156.25 margin=+1.8544 diffs=0 t=0.7s
+Summary: total_cases=16 mismatches=0 polya_violations=0

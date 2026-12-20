@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Neumann Pólya's Conjecture for Four-Dimensional Prolate and Oblate Spheroids"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+date-released: "2026-12-20"
+version: "1.0"
+repository-code: "https://github.com/mik-tf/neumann-polya-4d-spheroids"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - "Pólya's conjecture"
+  - "Neumann Laplacian"
+  - "eigenvalue counting function"
+  - "four-dimensional spheroids"
+  - "prolate spheroid"
+  - "oblate spheroid"
+  - "lifted Prüfer phase"
+  - "interval arithmetic"
+  - "Lean 4"

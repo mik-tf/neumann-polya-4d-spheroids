@@ -1,0 +1,23 @@
+OBLATE_BRIDGE SELF-CERT OK (PI=[3.141592653590,3.141592653590], NTAB=23, NELO=24)
+OBL_BRIDGE [0.550,0.600] k=[100.0, 460.0] strips=16 nu= 768 steps= 11218 min_dk=0.0050 min_sl=+0.01467 fail=0 chk=ee8d17e1fa3ed8bc CERTIFIED
+OBL_BRIDGE [0.550,0.600] k=[460.0, 900.0] strips=30 nu=1280 steps= 34464 min_dk=0.0011 min_sl=+0.00942 fail=0 chk=8b3ae8ce54646d54 CERTIFIED
+OBL_BRIDGE [0.600,0.650] k=[100.0, 440.0] strips=14 nu= 768 steps=  9459 min_dk=0.0008 min_sl=+0.01457 fail=0 chk=336c2a494c20093b CERTIFIED
+OBL_BRIDGE [0.600,0.650] k=[440.0, 840.0] strips=28 nu=1280 steps= 26508 min_dk=0.0070 min_sl=+0.01289 fail=0 chk=f3177e9ea7c2c814 CERTIFIED
+OBL_BRIDGE [0.650,0.700] k=[100.0, 400.0] strips=12 nu= 768 steps=  6976 min_dk=0.0201 min_sl=+0.01601 fail=0 chk=f77e82fc755c3831 CERTIFIED
+OBL_BRIDGE [0.650,0.700] k=[400.0, 720.0] strips=22 nu=1280 steps= 15636 min_dk=0.0047 min_sl=+0.01550 fail=0 chk=30299fb2cbb65251 CERTIFIED
+OBL_BRIDGE [0.700,0.750] k=[100.0, 360.0] strips=10 nu= 768 steps=  4974 min_dk=0.0675 min_sl=+0.01776 fail=0 chk=0db89d8d7fc31bbd CERTIFIED
+OBL_BRIDGE [0.700,0.750] k=[360.0, 640.0] strips=16 nu=1024 steps= 13995 min_dk=0.0141 min_sl=+0.00699 fail=0 chk=dc7bdb39d1345a69 CERTIFIED
+OBL_BRIDGE [0.750,0.800] k=[100.0, 340.0] strips=10 nu= 768 steps=  4217 min_dk=0.0087 min_sl=+0.02149 fail=0 chk=bb3d86ce12dd4efa CERTIFIED
+OBL_BRIDGE [0.750,0.800] k=[340.0, 580.0] strips=14 nu=1024 steps=  9438 min_dk=0.0538 min_sl=+0.01009 fail=0 chk=c7913e0236e38acd CERTIFIED
+OBL_BRIDGE [0.800,0.850] k=[100.0, 320.0] strips= 8 nu= 768 steps=  3244 min_dk=0.0267 min_sl=+0.01996 fail=0 chk=a52eb66a3934a03d CERTIFIED
+OBL_BRIDGE [0.800,0.850] k=[320.0, 560.0] strips=12 nu=1024 steps=  8629 min_dk=0.0019 min_sl=+0.00819 fail=0 chk=664c1889d03dfeeb CERTIFIED
+OBL_BRIDGE [0.850,0.900] k=[100.0, 300.0] strips= 8 nu= 768 steps=  2692 min_dk=0.0837 min_sl=+0.02433 fail=0 chk=731643f6601e89d3 CERTIFIED
+OBL_BRIDGE [0.850,0.900] k=[300.0, 520.0] strips=10 nu=1024 steps=  6719 min_dk=0.0121 min_sl=+0.00788 fail=0 chk=8e5c0e584ad9645e CERTIFIED
+OBL_BRIDGE [0.900,0.940] k=[100.0, 280.0] strips= 6 nu= 768 steps=  1729 min_dk=0.0439 min_sl=+0.02740 fail=0 chk=465541bac91bf1a7 CERTIFIED
+OBL_BRIDGE [0.900,0.940] k=[280.0, 480.0] strips= 8 nu=1024 steps=  3819 min_dk=0.0150 min_sl=+0.01264 fail=0 chk=e10dbe67f8bfe611 CERTIFIED
+OBL_BRIDGE [0.940,0.970] k=[100.0, 280.0] strips= 4 nu= 768 steps=  1175 min_dk=0.1618 min_sl=+0.02463 fail=0 chk=f9250f4a21ef14ce CERTIFIED
+OBL_BRIDGE [0.940,0.970] k=[280.0, 480.0] strips= 6 nu=1024 steps=  2709 min_dk=0.0991 min_sl=+0.01555 fail=0 chk=0c6f2a033a668cc9 CERTIFIED
+OBL_BRIDGE [0.970,0.990] k=[100.0, 300.0] strips= 4 nu= 768 steps=  1114 min_dk=0.0001 min_sl=+0.03389 fail=0 chk=bad18624bc11c2c9 CERTIFIED
+OBL_BRIDGE [0.970,0.990] k=[300.0, 520.0] strips= 6 nu=1024 steps=  2369 min_dk=0.0028 min_sl=+0.02462 fail=0 chk=3a3b6dc497abc6bf CERTIFIED
+OBL_BRIDGE [0.990,0.995] k=[100.0, 500.0] strips= 4 nu=1024 steps=  1876 min_dk=0.0337 min_sl=+0.04153 fail=0 chk=344882a5a198083e CERTIFIED
+SUMMARY(PART4_[0.550,0.995]) stages=21 total_strips=248 total_steps=172960 global_min_dk=0.0001 global_min_sl=+0.00699 failed_strips=0 chk=787c73bb643c79ed

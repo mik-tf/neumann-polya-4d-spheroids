@@ -1,0 +1,11 @@
+SEAM_AUDIT_SUMMARY:
+  manifest_sources_verified : 12
+  manifest_outputs_verified : 32
+  o0_eq_o2_pairs_verified   : 15 (-O0 == -O2 byte-identical)
+  ball_B4_overlap           : [47, 60] (ALL k > 0)
+  prolate_bands_verified    : 15 (covering 100% of (0, 1] x (0, inf))
+  oblate_bands_verified     : 28 (covering 100% of (0, 1] x (0, inf))
+  ieee754_ulp_seams         : ZERO_GAPS
+  ritz_crosscheck           : ritz4d=True, TOTAL_VIOLATIONS=0
+  lean_cert_table_sync      : PASS (15 prolate + 28 oblate bands, 15/15 digests parsed & matched)
+ALL_SEAMS_VERIFIED_OK

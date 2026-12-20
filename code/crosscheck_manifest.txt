@@ -1,0 +1,8 @@
+CROSSCHECK_MANIFEST_SUMMARY:
+  sources_sha256_verified  : 12/12
+  outputs_sha256_verified  : 32/32
+  c99_o0_eq_o2_pairs       : 15/15 (-O0 == -O2 byte-identical, FMA=0 audited)
+  lean_cert_records_parsed : 15/15 (100% disk and manifest SHA-256 match)
+  lean_prolate_bands       : 15 (contiguous cover of (0, 1], peak tail <= 475)
+  lean_oblate_bands        : 28 (contiguous cover of (0, 1], peak tail <= 1050)
+ALL_CROSSCHECKS_PASS

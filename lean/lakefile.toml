@@ -1,0 +1,6 @@
+name = "polya_4d_neumann"
+version = "0.1.0"
+defaultTargets = ["Polya4DNeumann"]
+
+[[lean_lib]]
+name = "Polya4DNeumann"
