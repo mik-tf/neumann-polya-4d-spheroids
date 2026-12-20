@@ -8,7 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
 date-released: "2026-12-20"
-version: "1.0"
+version: "1.0.1"
+doi: "10.5281/zenodo.25437567"
 repository-code: "https://github.com/mik-tf/neumann-polya-4d-spheroids"
 license:
   - CC-BY-4.0

@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Neumann Laplacian; eigenvalue counting function; four-dimensional spheroids; prolate spheroid; oblate spheroid; lifted Prüfer phase; Carlson elliptic integrals; interval arithmetic; Lean 4.
 
-*Version 1.0, 2026-12-20. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-20. DOI: [doi:10.5281/zenodo.25437567](https://doi.org/10.5281/zenodo.25437567). This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -531,7 +531,7 @@ This paper proves Neumann Pólya's conjecture $N_N(E_4; k) \ge k^4 / 64$ for all
 
 # Code and data availability {#sec.availability}
 
-The code and data are archived at https://github.com/mik-tf/neumann-polya-4d-spheroids; the archived DOI is added in version 1.0.1. The manuscript and figures are CC BY 4.0; the code and Lean 4 sources are MIT-licensed. To reproduce the build, binary hygiene (`FMA = 0`, `libm = 0`), seam check, manifest cross-check, and Lean 4 check (pass `--all` to re-run all 15 transcripts):
+The code and data are archived at https://github.com/mik-tf/neumann-polya-4d-spheroids (DOI: 10.5281/zenodo.25437567). The manuscript and figures are CC BY 4.0; the code and Lean 4 sources are MIT-licensed. To reproduce the build, binary hygiene (`FMA = 0`, `libm = 0`), seam check, manifest cross-check, and Lean 4 check (pass `--all` to re-run all 15 transcripts):
 
 ```bash
 bash code/build_and_verify.sh

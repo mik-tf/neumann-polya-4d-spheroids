@@ -2,7 +2,9 @@
 
 A computer-assisted proof that every four-dimensional prolate and oblate spheroid satisfies Pólya's conjecture for Neumann eigenvalues across all aspect ratios $\gamma \in (0, 1]$ and all frequencies $k > 0$.
 
-Version 1.0, 2026-12-20.
+Version 1.0.1, 2026-12-20.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25437567.svg)](https://doi.org/10.5281/zenodo.25437567)
 
 ## Main Result
 
@@ -39,7 +41,7 @@ cd lean && lake build && lake env lean AxiomsCheck.lean && (ulimit -s unlimited 
 
 ## Cite as
 
-M. Perreault, *Neumann Pólya's Conjecture for Four-Dimensional Prolate and Oblate Spheroids*, Version 1.0, 2026 (DOI to be added).
+M. Perreault, *Neumann Pólya's Conjecture for Four-Dimensional Prolate and Oblate Spheroids*, Version 1.0, 2026 (DOI: [10.5281/zenodo.25437567](https://doi.org/10.5281/zenodo.25437567)).
 
 ## License
 

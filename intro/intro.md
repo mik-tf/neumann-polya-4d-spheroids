@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; free-edge vibrations; Neumann Laplacian; four-dimensional spheroids; Weyl volume law; prolate and oblate shapes; interval arithmetic; Lean 4.
 
-*Version 1.0, 2026-12-20. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-20. DOI: [doi:10.5281/zenodo.25437567](https://doi.org/10.5281/zenodo.25437567). This text is licensed under CC BY 4.0.*
 
 # Free edges instead of clamped edges {#sec.question}
 
