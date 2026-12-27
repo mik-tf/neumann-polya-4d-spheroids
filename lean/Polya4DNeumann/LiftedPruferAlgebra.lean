@@ -211,7 +211,8 @@ theorem oblate_right_branch_G_poly_nonneg {y a0 rt2 : R}
     for z >= 0, A0 >= 0, B0 >= 0, every term of the shifted numerator
     8*(5*(z + A0/2)^2*(z + B0) ...) - 7*(...) lowers to a manifestly nonnegative sum of
     monomials in (z, A0, B0) when A0 >= B0 >= 0; here we verify the key quadratic identity
-    (2*z + A0)^2 >= 4*z*(z + A0) with exact surplus A0^2 >= 0. -/
+    (2*z + A0)^2 >= 4*z*(z + A0) with exact surplus A0^2 >= 0, together with explicit
+    nonnegativity of the exact shifted polynomial z*(2*z - 3*d)^2*(z + d) + P_+(z, B0, e, d). -/
 theorem prolate_radial_surplus_identity (z A0 : R) :
     (ofNatF 2 * z + A0) * (ofNatF 2 * z + A0) =
     ofNatF 4 * z * (z + A0) + A0 * A0 := by
@@ -238,6 +239,51 @@ theorem prolate_radial_surplus_identity (z A0 : R) :
             OrderedField.add_assoc (ofNatF 4 * z * z), e2, e3]
     _ = ofNatF 4 * z * (z + A0) + A0 * A0 := by
         rw [h2a, OrderedField.left_distrib]
+
+theorem prolate_radial_G_ratio_poly_nonneg {z B0 e d : R}
+    (hz : (0 : R) ≤ z) (hB0 : (0 : R) ≤ B0) (he : (0 : R) ≤ e) (hd : (0 : R) ≤ d) :
+    (0 : R) ≤ z * ((ofNatF 2 * z - ofNatF 3 * d) * (ofNatF 2 * z - ofNatF 3 * d)) * (z + d) +
+      (ofNatF 41 * B0 * (d * d * d) + ofNatF 41 * B0 * e * (d * d) +
+       ofNatF 123 * (B0 * B0) * (d * d) + ofNatF 82 * (B0 * B0) * e * d +
+       ofNatF 123 * (B0 * B0 * B0) * d + ofNatF 41 * (B0 * B0 * B0) * e +
+       ofNatF 41 * (B0 * B0 * B0 * B0) +
+       ofNatF 9 * z * e * (d * d) + ofNatF 152 * z * B0 * (d * d) +
+       ofNatF 118 * z * B0 * e * d + ofNatF 277 * z * (B0 * B0) * d +
+       ofNatF 109 * z * (B0 * B0) * e + ofNatF 134 * z * (B0 * B0 * B0) +
+       ofNatF 4 * (z * z) * e * d + ofNatF 146 * (z * z) * B0 * d +
+       ofNatF 104 * (z * z) * B0 * e + ofNatF 149 * (z * z) * (B0 * B0) +
+       ofNatF 36 * (z * z * z) * e + ofNatF 60 * (z * z * z) * B0) := by
+  have hz2 : (0 : R) ≤ z * z := OrderedField.mul_nonneg hz hz
+  have hz3 : (0 : R) ≤ z * z * z := OrderedField.mul_nonneg hz2 hz
+  have hB2 : (0 : R) ≤ B0 * B0 := OrderedField.mul_nonneg hB0 hB0
+  have hB3 : (0 : R) ≤ B0 * B0 * B0 := OrderedField.mul_nonneg hB2 hB0
+  have hB4 : (0 : R) ≤ B0 * B0 * B0 * B0 := OrderedField.mul_nonneg hB3 hB0
+  have hd2 : (0 : R) ≤ d * d := OrderedField.mul_nonneg hd hd
+  have hd3 : (0 : R) ≤ d * d * d := OrderedField.mul_nonneg hd2 hd
+  have hsos : (0 : R) ≤ z * ((ofNatF 2 * z - ofNatF 3 * d) * (ofNatF 2 * z - ofNatF 3 * d)) * (z + d) :=
+    OrderedField.mul_nonneg (OrderedField.mul_nonneg hz (sq_nonneg _)) (add_nonneg hz hd)
+  refine add_nonneg hsos ?_
+  repeat' apply add_nonneg
+  all_goals first
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hB0) hd3
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hB0) he) hd2
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hB2) hd2
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hB2) he) hd
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hB3) hd
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hB3) he
+    | exact OrderedField.mul_nonneg (ofNatF_nonneg _) hB4
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz) he) hd2
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz) hB0) hd2
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz) hB0) he) hd
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz) hB2) hd
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz) hB2) he
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz) hB3
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz2) he) hd
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz2) hB0) hd
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz2) hB0) he
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz2) hB2
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz3) he
+    | exact OrderedField.mul_nonneg (OrderedField.mul_nonneg (ofNatF_nonneg _) hz3) hB0
 
 /-- Exact two-window union cover for k > 0: if P holds on (0, k_mid] and on [k_tail, inf)
     with k_tail <= k_mid, then P holds for every k > 0. -/

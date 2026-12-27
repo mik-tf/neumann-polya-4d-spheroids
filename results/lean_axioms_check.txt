@@ -7,6 +7,7 @@
 'Polya4DNeumann.right_branch_row_monotone' does not depend on any axioms
 'Polya4DNeumann.oblate_right_branch_G_poly_nonneg' depends on axioms: [propext]
 'Polya4DNeumann.prolate_radial_surplus_identity' does not depend on any axioms
+'Polya4DNeumann.prolate_radial_G_ratio_poly_nonneg' depends on axioms: [propext]
 'Polya4DNeumann.two_window_cover' does not depend on any axioms
 'Polya4DNeumann.three_window_cover' does not depend on any axioms
 'Polya4DNeumann.s3_harmonic_multiplicity_sum' depends on axioms: [propext, Quot.sound]

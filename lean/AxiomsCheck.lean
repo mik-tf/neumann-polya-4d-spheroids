@@ -15,6 +15,7 @@ import Polya4DNeumann
 #print axioms Polya4DNeumann.right_branch_row_monotone
 #print axioms Polya4DNeumann.oblate_right_branch_G_poly_nonneg
 #print axioms Polya4DNeumann.prolate_radial_surplus_identity
+#print axioms Polya4DNeumann.prolate_radial_G_ratio_poly_nonneg
 #print axioms Polya4DNeumann.two_window_cover
 #print axioms Polya4DNeumann.three_window_cover
 #print axioms Polya4DNeumann.s3_harmonic_multiplicity_sum
